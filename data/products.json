@@ -1,0 +1,65 @@
+[
+	{
+		"id": 1,
+		"name": "MacBook Air M1 13”",
+		"price": 5999,
+		"image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+		"description": "Leve, silencioso e potente com chip M1. Ideal para estudos, trabalho e uso diário."
+	},
+	{
+		"id": 2,
+		"name": "MacBook Pro 14”",
+		"price": 12999,
+		"image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+		"description": "Alto desempenho para edição, programação e tarefas pesadas."
+	},
+	{
+		"id": 3,
+		"name": "iMac 24”",
+		"price": 9999,
+		"image": "https://images.unsplash.com/photo-1547082299-de196ea013d6?q=80&w=1170&auto=format&fit=crop",
+		"description": "Desktop elegante com tela grande. Ideal para produtividade."
+	},
+	{
+		"id": 4,
+		"name": "Mac Mini",
+		"price": 4499,
+		"image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7",
+		"description": "Computador compacto com ótimo desempenho para setups profissionais."
+	},
+	{
+		"id": 5,
+		"name": "Placa de Vídeo",
+		"price": 599,
+		"image": "https://images.unsplash.com/photo-1591488320449-011701bb6704",
+		"description": "Acelere gráficos e jogos com uma placa de vídeo dedicada."
+	},
+	{
+		"id": 6,
+		"name": "Memória RAM 16GB",
+		"price": 399,
+		"image": "https://images.unsplash.com/photo-1562976540-1502c2145186",
+		"description": "Mais desempenho para multitarefa."
+	},
+	{
+		"id": 7,
+		"name": "Teclado Apple",
+		"price": 799,
+		"image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
+		"description": "Teclado elegante e confortável para uso diário."
+	},
+	{
+		"id": 8,
+		"name": "Trackpad Apple",
+		"price": 999,
+		"image": "https://images.unsplash.com/photo-1587614382346-4ec70e388b28",
+		"description": "Controle preciso com gestos multi-touch."
+	},
+	{
+		"id": 9,
+		"name": "Monitor Apple Studio Display 27”",
+		"price": 14999,
+		"image": "https://images.unsplash.com/photo-1593642634367-d91a135587b5?q=80&w=1170&auto=format&fit=crop",
+		"description": "Monitor Retina 5K de 27 polegadas com cores precisas e alta definição. Ideal para edição, design e produtividade com qualidade profissional."
+	}
+]
